@@ -1,0 +1,146 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Playfair Display', serif;
+  background: linear-gradient(135deg, rgba(230,245,255,1), rgba(255,250,230,0.9));
+  color: #2b3a55;
+  overflow-x: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.container {
+  text-align: center;
+  max-width: 600px;
+  padding: 20px;
+}
+
+h1, h2 {
+  margin-bottom: 15px;
+}
+
+.subtitle {
+  font-size: 1.1em;
+  color: #556;
+  opacity: 0.8;
+  margin-bottom: 30px;
+}
+
+.next-btn {
+  background: rgba(80,130,255,0.25);
+  border: 2px solid rgba(80,130,255,0.4);
+  color: #1b2b4f;
+  padding: 10px 20px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.next-btn:hover {
+  background: rgba(255, 255, 255, 0.6);
+  transform: scale(1.05);
+  box-shadow: 0 0 12px rgba(120, 180, 255, 0.5);
+}
+
+/* --- Эффекты при наведении --- */
+
+.next-btn {
+  transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.next-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 10px rgba(173, 216, 255, 0.6);
+}
+
+h1, h2, .subtitle {
+  transition: text-shadow 0.3s ease;
+}
+
+h1:hover, h2:hover, .subtitle:hover {
+  text-shadow: 0 0 8px rgba(150, 200, 255, 0.4);
+}
+
+
+.fade-in {
+  animation: fadeIn 1.5s ease forwards;
+}
+
+.hidden {
+  display: none;
+}
+
+.love-text {
+  font-size: 2em;
+  color: #ffd84d;
+  text-shadow: 0 0 15px rgba(255, 215, 0, 0.6);
+  animation: glow 2s infinite alternate;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes glow {
+  from { text-shadow: 0 0 5px rgba(255, 215, 0, 0.3); }
+  to { text-shadow: 0 0 25px rgba(255, 215, 0, 0.8); }
+}
+
+.particles {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+@keyframes breathe {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.02);
+  }
+}
+
+h1 {
+  animation: breathe 4s ease-in-out infinite;
+}
+
+.floating-heart {
+  position: fixed;
+  bottom: -40px;
+  font-size: 40px;
+  opacity: 0.35;
+  filter: blur(3px);
+  animation: floatHeart 8s ease-in forwards;
+  pointer-events: none;
+  z-index: 1; /* добавляем */
+}
+
+.container {
+  position: relative;
+  z-index: 2; /* поднимаем основной контент */
+}
+
+@keyframes floatHeart {
+  0% {
+    transform: translateY(0) scale(1);
+  }
+  50% {
+    transform: translateY(-200px) scale(1.2);
+    opacity: 0.5;
+  }
+  100% {
+    transform: translateY(-600px) scale(0.9);
+    opacity: 0;
+  }
+
+}
+
+

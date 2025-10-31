@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Для моей любимой Ани 💙</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <audio id="clickSound" src="click.mp3" preload="auto"></audio>
+
+  <div class="container">
+    <section id="intro" class="fade-in">
+      <h1>Для моей любимой Ани</h1>
+      <p class="subtitle">Маленький сайт, который говорит больше, чем слова</p>
+      <button class="next-btn" onclick="playSound(); nextSection();">Дальше 💫</button>
+    </section>
+
+    <section id="story" class="hidden">
+      <p>Знаю, это достаточно маленький сайт, прям малюсенький, но если нет настроения, всегда можешь открыть и посмотреть :).</p>
+      <button class="next-btn" onclick="playSound(); nextSection();">Продолжить 💛</button>
+    </section>
+    
+    <section id="story2" class="hidden">
+      <p>Как я говорил ранее, хоть между нами и тысячи киллометров, но помни что смотрим на одно небо, и наблюдаем за теми же звездами.</p>
+      <button class="next-btn" onclick="playSound(); nextSection();">Продолжить 💙</button>
+    </section>
+
+    <section id="final" class="hidden">
+      <h2 class="love-text">Я люблю тебя 💛</h2>
+      <div class="particles"></div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
